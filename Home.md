@@ -1,6 +1,6 @@
 # MHC BindingInteraction pipeline Manual
  
-##Overall
+## Overall
  
 The MHCBI pipeline has four stages (including an optional step in the last stage), each stage having its own algorithm (named here as steps).
 
