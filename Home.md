@@ -87,6 +87,11 @@ After configuring the _new project_ you can run the pipeline. The **Third step**
 | 2    | Configure folders and scripts for the _new project_ | ./pre-run.sh (option 2) |
 | 3    | Run the MHCBI pipeline                              | ./pre-run.sh (option 3) |
 
+## Summary script
+To see the summary script description:
+
+[tester.sh](https://github.com/fidic-biomath/BindingInteraction/wiki/MHCBI:-tester.sh-script)
+
 ***
 
 ## Hierarchy
