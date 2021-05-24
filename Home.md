@@ -37,7 +37,7 @@ After configuring the _new project_ you can run the pipeline. The **Third step**
 
    2.  Performing the four-stage methodology step by step.
 
-
+Each step's hierarchy is explained below (go to hierarchy).
 
 ## Running steps
  
@@ -74,22 +74,7 @@ Free unco+D energy in solvent=` (energy value in hartree)
 ```
 Such energy will be used by the user for computing **BE**.
 
-Each step's hierarchy is explained below (go to hierarchy).
-
-
-
 ***
-
-`setup.sh` and `pre-runs.sh` scripts create `*.log` files having all required paths. You can modify them without using the pipeline, but you cannot change any word related to the format. It is advisable to use the pipeline for setting paths.
-
-In the `pre-run.sh` script, the **Second step** configures the pipeline core in all the new folders that will become the _new project_. If the MHCBI cannot detect one of the required paths, the configuration step will not be performed.
-
-After configuring the _new project_ you can run the pipeline. The **Third step** has two options for running MHCBI concerning a PDB structure:
-
-   1.  Performing the four-stage methodology in a single step.
-
-   2.  Performing the four-stage methodology step by step.
-
 
 ## To sum up
 
