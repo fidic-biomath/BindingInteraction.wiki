@@ -1,6 +1,6 @@
 # MHC BindingInteraction pipeline Manual
 
-The MHCBI pipeline has four stages (including an optional step in the last stage), each stage having its own algorithm (named here as steps).
+The MHCBI pipeline has four stages (including an optional step in the last stage), each stage having its own algorithm (named here as steps). Each step's hierarchy is explained below (go to hierarchy).
  
 ## Configuring the run
 
@@ -37,7 +37,7 @@ After configuring the _new project_ you can run the pipeline. The **Third step**
 
    2.  Performing the four-stage methodology step by step.
 
-Each step's hierarchy is explained below (go to hierarchy).
+
 
 ## Running steps
  
