@@ -74,6 +74,8 @@ Free unco+D energy in solvent=` (energy value in hartree)
 ```
 Such energy will be used by the user for computing **BE**.
 
+Additional information about the methods could be consulted here: [FMO-GAMES](http://myweb.liu.edu/~nmatsuna/gamess/input/FMO.html) and [FACIO](https://www.jstage.jst.go.jp/article/jccj/7/1/7_H1920/_article/-char/en). 
+
 ***
 
 ## To sum up
