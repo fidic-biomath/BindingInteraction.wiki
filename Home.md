@@ -89,7 +89,7 @@ Additional information about the methods could be consulted here: [FMO-GAMES](ht
 ## Summary script
 To see the summary script description:
 
-[tester.sh](https://github.com/fidic-biomath/BindingInteraction/wiki/MHCBI:-tester.sh-script)
+Run [tester.sh](https://github.com/fidic-biomath/BindingInteraction/wiki/MHCBI:-tester.sh-script)
 
 ***
 
