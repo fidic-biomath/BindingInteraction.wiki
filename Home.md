@@ -20,6 +20,23 @@ The <ins>PDB structure's</ins> name is the PDB structure, located in the previou
 A PDB file can have several molecules, and because of this, it is necessary take into account the following guidelines in this MHCBI pipeline:
 
    1.  PDB structures having an _MHC-like receptor-ligand_: A receptor must be named as the **A** and **B chain** and the ligand as the **P chain**. All crystallographic water molecules must be named as the **V chain**.
+   2.  PDB structures having a _12-column features_: The `test` folder contains two examples (shortened 1BX2 and 3OXS) having 12-column features as should be used for every PDB structure in any project. All information not related to 3D atomic coordinates must be removed from the PDB structure for a _new project_.
+   3.  PDB structures name: PDB structures must only be named to use alpha-numeric characters without any blank spaces. Remove any special character (e.g. #$/!@'Â´), including any kind of hyphen (-_), or punctuation (.,:;) from your PDB structure's name.
+
+The <ins>to-do work path</ins> is the directory where you place the _new project_.
+
+The <ins>name of your work</ins> is your _new project_'s name.
+
+`setup.sh` and `pre-runs.sh` scripts create `*.log` files having all required paths. You can modify them without using the pipeline, but you cannot change any word related to the format. It is advisable to use the pipeline for setting paths.
+
+In the `pre-run.sh` script, the **Second step** configures the pipeline core in all the new folders that will become the _new project_. If the MHCBI cannot detect one of the required paths, the configuration step will not be performed.
+
+After configuring the _new project_ you can run the pipeline. The **Third step** has two options for running MHCBI concerning a PDB structure:
+
+   1.  Performing the four-stage methodology in a single step.
+
+   2.  Performing the four-stage methodology step by step.
+
 
 
 ## Running steps
