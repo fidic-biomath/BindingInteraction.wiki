@@ -17,7 +17,7 @@ The <ins>PDB structure path</ins> is the directory where the _new project_ is pl
 
 The <ins>PDB structure's</ins> name is the PDB structure, located in the previous path. 
 
-A PDB file can have several molecules, adn because of this, it is necessary take into account the following guidelines in this MHCBI pipeline:
+A PDB file can have several molecules, and because of this, it is necessary take into account the following guidelines in this MHCBI pipeline:
 
    1.  PDB structures having an _MHC-like receptor-ligand_: A receptor must be named as the **A** and **B chain** and the ligand as the **P chain**. All crystallographic water molecules must be named as the **V chain**.
 
