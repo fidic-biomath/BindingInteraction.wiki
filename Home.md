@@ -43,7 +43,7 @@ After configuring the _new project_ you can run the pipeline. The **Third step**
  
 The **First step** modifies PDB structure (input) by adding water molecules using the Dowser program and performs some optimization procedures for refining PDB geometry. At the end of this step a PDB file and .arc file (MOPAC output) are used as input for the **Second step**.
 
-The **Second step** uses **First step** output and  `listm.log` for building new structures according to the written orders in `listm.log`: the new structures are named here as mutations.
+The **Second step** uses **First step** output and  `listm.log` [see](https://github.com/fidic-biomath/BindingInteraction/wiki/MHCBI:-listm.log) for building new structures according to the written orders in `listm.log`: the new structures are named here as mutations.
 
 Each mutation is performed by the Dunbrack library using the UCSF Chimera program. Multiple amino acid changes can be made for the same PDB structure. To sum up, the **Second step** creates new similar protein geometries from the initial PDB structure in the **First step**.  After creating new geometries, the **Second step** performs partial optimizations.
 
