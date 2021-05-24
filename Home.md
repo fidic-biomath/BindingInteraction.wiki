@@ -200,6 +200,6 @@ PDB file '/home/work_path/work_name/../dowser/1_iter/placed_waters_3.pdb' contai
 ```
 The following message could appear due to a non-existent binary path related to another process in VMD:
 
-`rlwrap: Command not found.`
+```/usr/local/lib/vmd/vmd_LINUXAMD64: /lib/x86_64-linux-gnu/libGL.so.1: no version information available (required by /usr/local/lib/vmd/vmd_LINUXAMD64)```
 
 Such messages do not affect the MHCBI performance.
