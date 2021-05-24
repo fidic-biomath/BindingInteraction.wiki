@@ -77,13 +77,6 @@ Such energy will be used by the user for computing **BE**.
 Each step's hierarchy is explained below (go to hierarchy).
 
 
-   2.  PDB structures having a _12-column features_: The `test` folder contains two examples (shortened 1BX2 and 3OXS) having 12-column features as should be used for every PDB structure in any project. All information not related to 3D atomic coordinates must be removed from the PDB structure for a _new project_.
-
-   3.  PDB structures name: PDB structures must only be named to use alpha-numeric characters without any blank spaces. Remove any special character (e.g. #$/!@'Â´), including any kind of hyphen (-_), or punctuation (.,:;) from your PDB structure's name.
-
-The <ins>to-do work path</ins> is the directory where you place the _new project_.
-
-The <ins>name of your work</ins> is your _new project_'s name.
 
 ***
 
