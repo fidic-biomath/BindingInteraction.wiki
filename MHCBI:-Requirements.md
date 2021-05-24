@@ -23,6 +23,13 @@ A helpful page for installing could be:
 
 1. https://www.biostars.org/p/196147/
 
+NOTE: The following message could appear due to a non-existent binary path related to another process in VMD:
+
+rlwrap: Command not found.
+
+You can install rlwrap (in ubuntu, apt-get install rlwrap)
+
+
 **For PROPKA 3.1:**
 You will need python 3.6 or higher and pip (python package installer) for installing PROPKA 3.1.
 For further information go to [GitHub repository.](https://github.com/jensengroup/propka)
