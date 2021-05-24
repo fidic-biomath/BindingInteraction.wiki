@@ -2,9 +2,9 @@ Here is the basic format of listm.log ...
 
 ```  
 #  Author: FIDIC Biomathematics Group
-#  Citation: Ortiz-Mahecha CA, Agudelo WA, Patarroyo MA, Patarroyo ME and Suarez CF. 
-#            MHCBI: a pipeline for calculating peptide-protein binding energy using semi-empirical 
-#            quantum mechanical methods with explicit/implicit solvent models. Submitted.
+#  Citation: Ortiz-Mahecha, Carlos A., Agudelo, William A., Patarroyo, Manuel A., Patarroyo, Manuel E. and Suárez, Carlos F. 
+#            "MHCBI: a pipeline for calculating peptide-MHC binding energy using semi-empirical quantum mechanical methods with explicit/implicit solvent models." 
+#             Briefings in Bioinformatics, 2021, 1-8. DOI: 10.1093/bib/bbab171
 #  Contact: fidic.biomath@gmail.com, caraortizmah@gmail.com
 #
 #  This is a template for listing residue changes to create new pdbs. 
