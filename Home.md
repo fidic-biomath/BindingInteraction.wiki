@@ -1,6 +1,28 @@
 # MHC BindingInteraction pipeline Manual
+
+The MHCBI pipeline has four stages (including an optional step in the last stage), each stage having its own algorithm (named here as steps).
  
-## Overall
+## Configuring the run
+
+After performing all installing steps, you can run the pipeline for a _new project_.
+```
+$./pre-run.sh
+```
+You must complete all steps in order. The **First step** is aimed at setting some paths prior to running a _new project_:
+
+> **Note:** A _new project_ is work performed by the MHCBI pipeline passing through the four stages: optimizations, mutations, charge assignment and calculations. 
+> All folders, inputs and outputs created during the whole process are the _new project_. Each individual PDB structure has one _new project_.
+
+The <ins>PDB structure path</ins> is the directory where the _new project_ is placed.
+
+The <ins>PDB structure's</ins> name is the PDB structure, located in the previous path. 
+
+A PDB file can have several molecules, adn because of this, it is necessary take into account the following guidelines in this MHCBI pipeline:
+
+   1.  PDB structures having an _MHC-like receptor-ligand_: A receptor must be named as the **A** and **B chain** and the ligand as the **P chain**. All crystallographic water molecules must be named as the **V chain**.
+
+
+## Running steps
  
 The MHCBI pipeline has four stages (including an optional step in the last stage), each stage having its own algorithm (named here as steps).
 
@@ -39,24 +61,6 @@ Such energy will be used by the user for computing **BE**.
 
 Each step's hierarchy is explained below (go to hierarchy).
 
-## Take into account
-
-After performing all installing instruction steps, you can run the pipeline for a _new project_.
-```
-$./pre-run.sh
-```
-You must complete all steps in order. The **First step** is aimed at setting some paths prior to running a _new project_:
-
-> **Note:** A _new project_ is work performed by the MHCBI pipeline passing through the four stages: optimizations, mutations, charge assignment and calculations. 
-> All folders, inputs and outputs created during the whole process are the _new project_. Each individual PDB structure has one _new project_.
-
-The <ins>PDB structure path</ins> is the directory where the _new project_ is placed.
-
-The <ins>PDB structure's</ins> name is the PDB structure, located in the previous path. 
-
-A PDB file can have several molecules, adn because of this, it is necessary take into account the following guidelines in this MHCBI pipeline:
-
-   1.  PDB structures having an _MHC-like receptor-ligand_: A receptor must be named as the **A** and **B chain** and the ligand as the **P chain**. All crystallographic water molecules must be named as the **V chain**.
 
    2.  PDB structures having a _12-column features_: The `test` folder contains two examples (shortened 1BX2 and 3OXS) having 12-column features as should be used for every PDB structure in any project. All information not related to 3D atomic coordinates must be removed from the PDB structure for a _new project_.
 
