@@ -2,47 +2,44 @@ The MHCBI pipeline only needs gfortran and some linux test processing tools (cut
 
 
 Before starting any procedure regarding the MHCBI pipeline, first of all type:
-
-    $ sudo apt update
+```
+  $ sudo apt update
   $ sudo apt install build-essential
   $ sudo apt install gfortran
   $ sudo apt install git
+```
 
-
-For Dowser installation:
+**For Dowser installation:**
 You must install csh prior to Dowser.
 For further information go to Dowser GitHub repository.
 
-For OpenBabel:
+**For OpenBabel:**
 Go to Open Babel wiki for installing it.
 Further information about releases OpenBabel GitHub
 
 
-For VMD:
+**For VMD:**
 For further information go to the following page.
 A helpful page for installing could be:
 
 1. https://www.biostars.org/p/196147/
 
-
-For PROPKA 3.1:
+**For PROPKA 3.1:**
 You will need python 3.6 or higher and pip (python package installer) for installing PROPKA 3.1.
 For further information go to GitHub repository.
 
-
-For MOPAC:
+**For MOPAC:**
 Installing MOPAC is straightforward (locating the MOPAC executable at http://openmopac.net/downloads.html). You only need to configure your .bashrc or .bash_profile by typing:
-
+```
 $ export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/opt/mopac/mopac_cuda_5.5_libs/
-
+```
 The following files must in this path:
+
 libcublas.so.5.5 libcudart.so.5.5 libiomp5.so
 
 Further information can be found at the MOPAC page requirements.
 
- 
-
-For GAMESS:
+**For GAMESS:**
 This is a general ab initio quantum chemistry package. It is not easy at all to install. To download the source code.
 Go to the Gordon's group page.
 Several pages that could be useful for installing GAMESS. You can clear up any doubts by reading several the pages mentioned below:
@@ -56,7 +53,7 @@ Several pages that could be useful for installing GAMESS. You can clear up any d
 4. http://katter-world.blogspot.com/2012/04/installing-gamess-on-ubuntu-64-bit-zz.html
 
 
-For GUI Facio:
+**For GUI Facio:**
 You need to install Wine for executing Facio; you must launch Facio through Wine as Facio is not open source.
 You can use the following page for Wine:
 1. https://vitux.com/how-to-install-wine-on-ubuntu/
