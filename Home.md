@@ -24,8 +24,6 @@ A PDB file can have several molecules, and because of this, it is necessary take
 
 ## Running steps
  
-The MHCBI pipeline has four stages (including an optional step in the last stage), each stage having its own algorithm (named here as steps).
-
 The **First step** modifies PDB structure (input) by adding water molecules using the Dowser program and performs some optimization procedures for refining PDB geometry. At the end of this step a PDB file and .arc file (MOPAC output) are used as input for the **Second step**.
 
 The **Second step** uses **First step** output and  `listm.log` for building new structures according to the written orders in `listm.log`: the new structures are named here as mutations.
