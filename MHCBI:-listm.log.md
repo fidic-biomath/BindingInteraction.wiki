@@ -1,4 +1,5 @@
-Here is the basic format of `listm.log` file ...
+Here is the basic format of `listm.log` file.
+The `#` symbol indicates the line is a comment line.
 
 ```  
 #  Author: FIDIC Biomathematics Group
