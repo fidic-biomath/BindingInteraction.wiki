@@ -2,7 +2,7 @@
 
 The MHCBI pipeline has four stages (including an optional step in the last stage), each stage having its own algorithm (named here as steps). Each step's hierarchy is explained below (go to hierarchy).
  
-## Configuring the run
+## Set up and run the pipeline
 
 After performing all installing steps, you can run the pipeline for a _new project_.
 ```
