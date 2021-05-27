@@ -1,7 +1,6 @@
 At the end of running pipeline, you can execute `tester.sh` script to obtain a summary information about the all calculations.
 
-Below is an example of the script output for `1bx2shortened` test (for run this test, you ...)
-
+Below is an example of the script output for `1bx2shortened` test:
 ```
 
 ##################################
