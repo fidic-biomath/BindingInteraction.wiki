@@ -79,9 +79,9 @@ Total MOPAC results failed ...  0 of 19
 3 complexes (3 receptors and 3 ligands)
 ###############################
 
-Complex binding energy = 56.34946 kcal/mol
-P02 Complex binding energy = 59.25591 kcal/mol
-P06 Complex binding energy = 63.41482 kcal/mol
+    Complex binding energy = -56.99344 kcal/mol
+P02 Complex binding energy = -51.69986 kcal/mol
+P06 Complex binding energy = -33.75998 kcal/mol
 
 ###############################
    GAMESS SQM (FMO-DFT-B)      
@@ -90,7 +90,7 @@ P06 Complex binding energy = 63.41482 kcal/mol
 3 complexes (3 receptors and 3 ligands)
 ###############################
 
-Complex binding energy = -.333481843 kcal/mol
+    Complex binding energy = -.333481843 kcal/mol
 P02 Complex binding energy = -.325955749 kcal/mol
 P06 Complex binding energy = -.303522621 kcal/mol
 
