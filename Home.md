@@ -70,7 +70,7 @@ The optional procedure is part of the **Fourth step** and uses the `final_pdbs` 
 The first energy printed below is the best in FMO/PCM
 ```
 ```
-Free unco+D energy in solvent=` (energy value in hartree)
+Free unco+D energy in solvent= (energy value in hartree)
 ```
 Such energy will be used by the user for computing **BE**.
 
