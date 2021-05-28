@@ -1,4 +1,4 @@
-*Example of program execution*
+* Example of program execution *
 
 ```
 Please select your option
