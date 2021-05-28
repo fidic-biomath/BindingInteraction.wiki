@@ -1,3 +1,5 @@
+*Example of program execution*
+
 ```
 Please select your option
 1. Configure FMO folders
@@ -6,7 +8,7 @@ Please select your option
 4. End running pipeline
 ```
 ______
-1
+Option 1
 ```
 *** Configuring folders for FMO calculations ***
  
@@ -23,7 +25,7 @@ Use GUI Facio for creating GAMESS inputs under Fragment Molecular Orbital (FMO) 
 
 ...going to the menu...
 ```
-**EXAMPLE (short test):**
+**Example (short test):**
 ```
 $ ls fmo-calculations/input_pdbs/
 C_noW.pdb  C_P02_2A.pdb  C_P06_2A.pdb  L_noW.pdb  L_P02_2A.pdb  L_P06_2A.pdb  R_noW.pdb  R_P02_2A.pdb  R_P06_2A.pdb
@@ -32,7 +34,7 @@ $ ls fmo-calculations/fmo_molecules/
 C_noW.inp  C_P02_2A.inp  C_P06_2A.inp  L_noW.inp  L_P02_2A.inp  L_P06_2A.inp  R_noW.inp  R_P02_2A.inp  R_P06_2A.inp
 ```
 _______
-2
+Option 2
 ```
 *** Preparing GAMESS execution command* **
  
@@ -53,7 +55,7 @@ Enter options for your GAMESS running:
 ...going to the menu...
 ```
 ______
-3
+Option 3
 ```
 *** Running input GAMESS ***
  
