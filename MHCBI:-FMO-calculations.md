@@ -41,8 +41,9 @@ The absolute GAMESS path name is  /usr/local/GAMESS/rungms
 Do you want to declare some options for GAMESS execution? type (Yes(Y/y), otherwise (No(N/n)): y
  *** 
  
-Options depends on your GAMESS customization level (read that in your own GAMESS installation). A standard option could be: 00 8
-where 00 is the installed GAMESS version number and 8 the cpu cores number
+Options depends on your GAMESS customization level (read that in your own GAMESS installation). 
+A standard option could be: 00 8 where 00 is the installed GAMESS version number 
+and 8 the cpu cores number
  
 Enter options for your GAMESS running: 
  
@@ -56,7 +57,8 @@ ______
 ```
 *** Running input GAMESS ***
  
-Did you complete all three running stages? If you really finished all stages type (Yes(Y/y), otherwise (No(N/n)): y
+Did you complete all three running stages? If you really finished all stages 
+type (Yes(Y/y), otherwise (No(N/n)): y
  *** 
  
 Did you perform GAMESS inputs using GUI Facio? type (Yes(Y/y) or (No(N/n)): y
