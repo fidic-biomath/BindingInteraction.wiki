@@ -85,6 +85,8 @@ Free unco+D energy in solvent= (energy value in hartree)
 ```
 Such energy will be used by the user for computing **BE**.
 
+For more information on how to perform the FMO calculation, please check the [example](https://github.com/fidic-biomath/BindingInteraction/wiki/MHCBI:-FMO-calculations).
+
 Additional information about the methods could be consulted here: [FMO-GAMES](http://myweb.liu.edu/~nmatsuna/gamess/input/FMO.html) and [FACIO](https://www.yumpu.com/en/document/read/44787615/facio-ver-1642-manual-thank-you-very-much-for-). 
 
 ***
