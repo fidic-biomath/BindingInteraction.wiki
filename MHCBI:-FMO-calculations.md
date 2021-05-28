@@ -25,7 +25,7 @@ Use GUI Facio for creating GAMESS inputs under Fragment Molecular Orbital (FMO) 
 
 ...going to the menu...
 ```
-**File paths (example short test):**
+**File paths (short test example):**
 ```
 $ ls fmo-calculations/input_pdbs/
 C_noW.pdb  C_P02_2A.pdb  C_P06_2A.pdb  L_noW.pdb  L_P02_2A.pdb  L_P06_2A.pdb  R_noW.pdb  R_P02_2A.pdb  R_P06_2A.pdb
